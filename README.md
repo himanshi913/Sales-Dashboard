@@ -3,7 +3,7 @@
 
 An interactive Power BI dashboard for analysing mobile phone sales. It supports sales tracking, reporting and business decisions aimed at growing sales.
 
-![Dashboard preview](Snapshot of Dashboard.png)
+![Dashboard preview]([Snapshot of Dashboard.png](https://github.com/himanshi913/Sales-Dashboard/blob/main/Snapshot%20of%20Dashboard.png))
 
 ## Objective
 
